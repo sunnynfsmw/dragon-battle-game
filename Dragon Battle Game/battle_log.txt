@@ -1,0 +1,152 @@
+sunny attacks Smaug for 20 damage. Smaug HP: 80
+Smaug attacks sunny for 25 damage. sunny HP: 75
+sunny attacks Smaug for 18 damage. Smaug HP: 62
+Smaug attacks sunny for 16 damage. sunny HP: 59
+sunny attacks Smaug for 15 damage. Smaug HP: 47
+Smaug attacks sunny for 22 damage. sunny HP: 37
+sunny attacks Smaug for 14 damage. Smaug HP: 33
+Smaug attacks sunny for 18 damage. sunny HP: 19
+sunny attacks Smaug for 13 damage. Smaug HP: 20
+Smaug attacks sunny for 20 damage. sunny HP: -1
+sunny attacks Smaug for 18 damage. Smaug HP: 82
+Smaug attacks sunny for 24 damage. sunny HP: 76
+sunny attacks Smaug for 17 damage. Smaug HP: 65
+Smaug attacks sunny for 19 damage. sunny HP: 57
+sunny attacks Smaug for 10 damage. Smaug HP: 55
+Smaug attacks sunny for 17 damage. sunny HP: 40
+sunny attacks Smaug for 13 damage. Smaug HP: 42
+Smaug attacks sunny for 25 damage. sunny HP: 15
+sunny attacks Smaug for 19 damage. Smaug HP: 23
+Smaug attacks sunny for 22 damage. sunny HP: 0
+sunny attacks Smaug for 12 damage. Smaug HP: 88
+Smaug attacks sunny for 20 damage. sunny HP: 80
+sunny attacks Smaug for 12 damage. Smaug HP: 76
+Smaug attacks sunny for 18 damage. sunny HP: 62
+sunny attacks Smaug for 12 damage. Smaug HP: 64
+Smaug attacks sunny for 18 damage. sunny HP: 44
+sunny attacks Smaug for 13 damage. Smaug HP: 51
+Smaug attacks sunny for 20 damage. sunny HP: 24
+sunny attacks Smaug for 12 damage. Smaug HP: 39
+Smaug attacks sunny for 22 damage. sunny HP: 2
+sunny attacks Smaug for 14 damage. Smaug HP: 25
+Smaug attacks sunny for 20 damage. sunny HP: 0
+sunny attacks Smaug for 16 damage. Smaug HP: 84
+Smaug attacks sunny for 24 damage. sunny HP: 76
+sunny attacks Smaug for 16 damage. Smaug HP: 68
+Smaug attacks sunny for 24 damage. sunny HP: 52
+sunny attacks Smaug for 16 damage. Smaug HP: 68
+Smaug attacks sunny for 15 damage. sunny HP: 47
+sunny attacks Smaug for 17 damage. Smaug HP: 83
+sunny attacks Smaug for 18 damage. Smaug HP: 65
+sunny heals for 14 HP. sunny HP: 81
+sunny attacks Smaug for 18 damage. Smaug HP: 47
+sunny attacks Smaug for 18 damage. Smaug HP: 29
+sunny fled from the battle.
+sunny attacks Smaug for 10 damage. Smaug HP: 90
+sunny attacks Smaug for 20 damage. Smaug HP: 70
+sunny heals for 11 HP. sunny HP: 71
+sunny failed to flee from the battle.
+sunny heals for 13 HP. sunny HP: 42
+sunny fled from the battle.
+sunny attacks Smaug for 13 damage. Smaug HP: 87
+Smaug attacks sunny for 22 damage. sunny HP: 78
+sunny heals for 15 HP. sunny HP: 93
+Smaug attacks sunny for 24 damage. sunny HP: 69
+sunny attacks Smaug for 12 damage. Smaug HP: 75
+Smaug attacks sunny for 25 damage. sunny HP: 44
+sunny heals for 15 HP. sunny HP: 59
+Smaug attacks sunny for 15 damage. sunny HP: 44
+sunny heals for 17 HP. sunny HP: 61
+Smaug attacks sunny for 24 damage. sunny HP: 37
+sunny heals for 16 HP. sunny HP: 53
+Smaug attacks sunny for 20 damage. sunny HP: 33
+sunny failed to flee from the battle.
+Smaug attacks sunny for 25 damage. sunny HP: 8
+sunny fled from the battle.
+sunny uses a potion and heals for 11 HP. sunny HP: 100
+Smaug attacks sunny for 25 damage. sunny HP: 75
+sunny attacks Smaug for 18 damage. Smaug HP: 82
+Smaug attacks sunny for 17 damage. sunny HP: 58
+sunny attacks Smaug for 17 damage. Smaug HP: 83
+Smaug attacks sunny for 17 damage. sunny HP: 83
+sunny attacks Smaug for 13 damage. Smaug HP: 70
+Smaug attacks sunny for 23 damage. sunny HP: 60
+sunny attacks Smaug for 20 damage. Smaug HP: 50
+Smaug attacks sunny for 16 damage. sunny HP: 44
+sunny uses a potion and heals for 12 HP. sunny HP: 56
+Smaug attacks sunny for 23 damage. sunny HP: 33
+sunny attacks Smaug for 11 damage. Smaug HP: 39
+Smaug attacks sunny for 24 damage. sunny HP: 9
+Smaug attacks sunny for 23 damage. sunny HP: 0
+sunny attacks Smaug for 14 damage. Smaug HP: 86
+Smaug attacks sunny for 15 damage. sunny HP: 85
+sunny attacks Smaug for 15 damage. Smaug HP: 71
+Smaug attacks sunny for 17 damage. sunny HP: 68
+sunny attacks Smaug for 14 damage. Smaug HP: 57
+Smaug attacks sunny for 20 damage. sunny HP: 48
+sunny attacks Smaug for 13 damage. Smaug HP: 44
+Smaug attacks sunny for 24 damage. sunny HP: 24
+sunny uses a potion and heals for 17 HP. sunny HP: 41
+Smaug attacks sunny for 21 damage. sunny HP: 20
+Smaug attacks sunny for 16 damage. sunny HP: 4
+sunny attacks Smaug for 18 damage. Smaug HP: 82
+Smaug attacks sunny for 16 damage. sunny HP: 84
+sunny attacks Smaug for 18 damage. Smaug HP: 64
+Smaug attacks sunny for 17 damage. sunny HP: 67
+sunny attacks Smaug for 14 damage. Smaug HP: 50
+Smaug attacks sunny for 18 damage. sunny HP: 49
+sunny attacks Smaug for 11 damage. Smaug HP: 39
+Smaug attacks sunny for 22 damage. sunny HP: 27
+sunny attacks Smaug for 16 damage. Smaug HP: 23
+Smaug attacks sunny for 22 damage. sunny HP: 5
+sunny uses a potion and heals for 15 HP. sunny HP: 20
+Smaug attacks sunny for 22 damage. sunny HP: 0
+sunny uses a potion and heals for 17 HP. sunny HP: 100
+Smaug attacks sunny for 19 damage. sunny HP: 81
+Smaug attacks sunny for 23 damage. sunny HP: 58
+Smaug attacks sunny for 25 damage. sunny HP: 33
+Smaug attacks sunny for 20 damage. sunny HP: 13
+Smaug attacks sunny for 23 damage. sunny HP: 0
+sunny attacks Smaug for 14 damage. Smaug HP: 86
+Smaug attacks sunny for 23 damage. sunny HP: 77
+sunny attacks Smaug for 10 damage. Smaug HP: 76
+Smaug attacks sunny for 17 damage. sunny HP: 60
+sunny attacks Smaug for 19 damage. Smaug HP: 57
+Smaug attacks sunny for 25 damage. sunny HP: 35
+sunny uses a potion and heals for 16 HP. sunny HP: 51
+Smaug attacks sunny for 23 damage. sunny HP: 28
+sunny attacks Smaug for 18 damage. Smaug HP: 82
+Smaug attacks sunny for 19 damage. sunny HP: 81
+sunny attacks Smaug for 20 damage. Smaug HP: 62
+Smaug attacks sunny for 20 damage. sunny HP: 61
+sunny attacks Smaug for 16 damage. Smaug HP: 46
+Smaug attacks sunny for 24 damage. sunny HP: 37
+sunny uses a potion and heals for 32 HP. sunny HP: 69
+Smaug attacks sunny for 18 damage. sunny HP: 51
+sunny attacks Smaug for 11 damage. Smaug HP: 35
+Smaug attacks sunny for 24 damage. sunny HP: 27
+Smaug attacks sunny for 15 damage. sunny HP: 12
+Smaug attacks sunny for 22 damage. sunny HP: 0
+sunny attacks Smaug for 10 damage. Smaug HP: 90
+Smaug attacks sunny for 20 damage. sunny HP: 80
+sunny uses a potion and heals for 20 HP. sunny HP: 100
+Smaug attacks sunny for 23 damage. sunny HP: 77
+Smaug attacks sunny for 22 damage. sunny HP: 55
+sunny attacks Smaug for 15 damage. Smaug HP: 75
+Smaug attacks sunny for 16 damage. sunny HP: 39
+sunny attacks Smaug for 20 damage. Smaug HP: 80
+Smaug attacks sunny for 25 damage. sunny HP: 75
+sunny attacks Smaug for 19 damage. Smaug HP: 61
+Smaug attacks sunny for 21 damage. sunny HP: 54
+sunny attacks Smaug for 15 damage. Smaug HP: 46
+Smaug attacks sunny for 15 damage. sunny HP: 39
+sunny attacks Smaug for 20 damage. Smaug HP: 26
+Smaug attacks sunny for 17 damage. sunny HP: 22
+sunny attacks Smaug for 18 damage. Smaug HP: 8
+Smaug missed the attack!
+Smaug attacks sunny for 15 damage. sunny HP: 7
+sunny uses a potion and heals for 34 HP. sunny HP: 41
+Smaug missed the attack!
+Smaug attacks sunny for 23 damage. sunny HP: 18
+sunny attacks Smaug for 12 damage. Smaug HP: 0
+sunny wins and loots gold from Smaug.
